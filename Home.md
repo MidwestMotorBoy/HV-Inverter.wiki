@@ -1,2 +1,2 @@
 Welcome to the HV-Inverter wiki!
-Requirements List: https://onedrive.live.com/edit.aspx?action=editnew&resid=C26A7EC7E2960586!139&ithint=file%2cdocx&action=editnew&ct=1679955163272&wdNewAndOpenCt=1679955163272&wdPreviousSession=74359e5f-cbe7-4c1f-a850-9cce8abe648b&wdOrigin=OFFICECOM-WEB.START.NEW
+Requirements Document and Design notes till better home is found: https://onedrive.live.com/edit.aspx?action=editnew&resid=C26A7EC7E2960586!139&ithint=file%2cdocx&action=editnew&ct=1679955163272&wdNewAndOpenCt=1679955163272&wdPreviousSession=74359e5f-cbe7-4c1f-a850-9cce8abe648b&wdOrigin=OFFICECOM-WEB.START.NEW
